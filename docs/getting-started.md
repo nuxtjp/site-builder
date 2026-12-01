@@ -3,10 +3,11 @@
 ## 日本語
 
 紹介・導入・セキュリティの日本語と英語を同じ設定で管理します。
-公開確認後に、Nuxtホストへパッケージを導入してください。`0.1.0`は現在公開準備中です。
+公開版を確認してから、Nuxtホストに導入してください。
 
 ```sh
-pnpm add --save-exact @nuxtjp/localized-site@0.2.7 nuxt@4.6.2 vue@3.5.43
+pnpm view @nuxtjp/localized-site version
+pnpm add --save-exact @nuxtjp/localized-site nuxt@4.7.1 vue@3.5.46
 ```
 
 ```ts
@@ -32,9 +33,9 @@ privacy/contactは説明のみで、リンク先や送信機能を仮定しま�
 ## English
 
 Use one configuration for Japanese/English introduction, getting-started and security content.
-Verify registry publication before installing `0.1.0`; it is currently being prepared for release.
+Check the published package version before installation.
 
-Install the exact package with Nuxt 4.6.2 and Vue 3.5.43, register the module with an explicit `contentRoot`, then copy and customize the generic example.
+Install the exact package with Nuxt 4.7.1 and Vue 3.5.46, register the module with an explicit `contentRoot`, then copy and customize the generic example.
 Both locales must satisfy the schema. Set `origin` to the actual public site URL.
 Run content validation, host typecheck and host build using the commands above.
 
@@ -44,4 +45,4 @@ The optional maintenance notice reads same-origin `/maintenance.json`; retrieval
 Website deployment and package publication require their own reviewed setup.
 
 For pre-release verification, replace the registry package with the exact reviewed TGZ, then test in an independent host.
-Use Node.js 22.19+ or 24.11+ and `pnpm@10.29.3`. Node 24.15.0 is the locally verified runtime.
+Use Node.js 22.19+ or 24.11+ and `pnpm@10.29.3`.
