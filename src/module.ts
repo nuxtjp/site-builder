@@ -41,7 +41,7 @@ const localizedSiteModule: NuxtModule<ModuleOptions> = defineNuxtModule<ModuleOp
   meta: {
     name: '@nuxtjp/localized-site',
     configKey: 'nuxtJpLocalizedSite',
-    compatibility: { nuxt: '^4.6.2' }
+    compatibility: { nuxt: '^4.7.1' }
   },
   defaults: {},
   async setup(options, nuxt) {
