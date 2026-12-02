@@ -45,4 +45,4 @@ The optional maintenance notice reads same-origin `/maintenance.json`; retrieval
 Website deployment and package publication require their own reviewed setup.
 
 For pre-release verification, replace the registry package with the exact reviewed TGZ, then test in an independent host.
-Use Node.js 22.19+ or 24.11+ and `pnpm@10.29.3`.
+Use Node.js 22.22.3+ (22.x) or 24.15.0+ (24.x) and `pnpm@10.29.3`.
