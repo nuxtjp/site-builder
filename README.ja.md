@@ -6,7 +6,7 @@
 
 ## 導入と設定
 
-公開版は `npm view @nuxtjp/localized-site version` で確認してください。Nuxt `^4.6.2`、Vue `^3.5.40`、Node.js 22.19以降または24.11以降を使用します。
+公開版は `npm view @nuxtjp/localized-site version` で確認してください。Nuxt `^4.7.1`、Vue `^3.5.46`、Node.js 22系は22.22.3以降、24系は24.15.0以降を使用します。
 
 ```sh
 pnpm add @nuxtjp/localized-site nuxt vue
