@@ -138,7 +138,6 @@
       "simple-git": "4.0.2",
       "@simple-git/argv-parser": "2.0.1",
       "esbuild": "0.28.2",
-      "cross-spawn@7": "7.1.0",
       "listhen>node-forge": "1.4.4",
       "undici@6": "6.29.1",
       "undici@7": "7.30.1",
